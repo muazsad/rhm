@@ -594,6 +594,7 @@
         </div>
         <div class="event-ctas">
           <a href="https://tally.so/r/M1EMo8" class="btn-primary" target="_blank" rel="noopener noreferrer">Register Now →</a>
+          <a href="soccer-schedule.html" class="btn-outline">View Schedule</a>
         </div>
       </div>
     </div>
@@ -769,6 +770,7 @@
             </div>
             <div class="event-ctas">
               ${event.registration?.registrationLink ? `<a href="${escapeEventText(event.registration.registrationLink)}" class="btn-primary" target="_blank" rel="noopener noreferrer">Register Now →</a>` : (event.registration?.enabled ? `<a href="#registration-modal" class="btn-primary" data-register-event data-event-id="${escapeEventText(event.id)}">Register Now →</a>` : '')}
+              ${/2026 RHM Soccer Tournament/i.test(event.title || '') ? `<a href="soccer-schedule.html" class="btn-outline">View Schedule</a>` : ''}
               ${event.tournamentLinked ? `<a href="tournament-live.html" class="btn-outline" style="border-color:var(--green);color:var(--green);">View Live Results</a>` : ''}
             </div>
           </div>
