@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Soccer Tournament Schedule | RHM</title>
+  <meta name="description" content="Game times and fields for the 2026 RHM Soccer Tournament, December 26 in East Windsor, CT.">
+  <link rel="icon" href="RHM-Logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:#0a0a0a;color:#fff;font-family:'DM Sans',sans-serif;line-height:1.5}
+    header{display:flex;justify-content:space-between;align-items:center;padding:.75rem 1.25rem;border-bottom:1px solid #222}
+    header img{height:52px;display:block} a{color:#2db84b}
+    main{max-width:1000px;margin:0 auto;padding:2rem 1.25rem 4rem}
+    h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.04em;line-height:1.05}
+    h1{font-size:clamp(2.5rem,9vw,4.25rem)} h2{font-size:2rem;color:#2db84b;margin:2.5rem 0 .25rem} h3{font-size:1.5rem}
+    .meta,.note{color:#b5b5b5} .meta{margin-top:.5rem}
+    label{display:block;margin-top:1.5rem;font-weight:700}
+    select{width:100%;max-width:340px;margin-top:.4rem;padding:.75rem;font:inherit;font-size:16px;background:#141414;color:#fff;border:1px solid #444}
+    .slot{display:grid;grid-template-columns:100px 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid #222}
+    .games{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+    .game{background:#141414;border:1px solid #2a2a2a;padding:.75rem .9rem}
+    .field{color:#2db84b;font-size:.82rem;font-weight:700;margin-bottom:.25rem}
+    .team{font-weight:700} .vs{color:#999;font-size:.8rem;line-height:1.2} .break{color:#b5b5b5}
+    .filtering .game[data-teams]:not(.match){opacity:.28} .game.match{border-color:#2db84b;background:#10240f}
+    @media(max-width:720px){.slot{grid-template-columns:1fr;gap:.6rem}.games{grid-template-columns:1fr}.filtering .game[data-teams]:not(.match),.filtering .slot.nomatch{display:none}}
+  </style>
+</head>
+<body>
+  <header><a href="index.html" aria-label="RHM home"><img src="RHM-Logo.png" alt="RHM"></a><a href="events.html">All events</a></header>
+  <main>
+    <h1>2026 Soccer Tournament Schedule</h1>
+    <p class="meta">Saturday, December 26, 2026 · 226 Main St, East Windsor, CT</p>
+    <label for="team">Find your team</label>
+    <select id="team"><option value="">All teams</option><option>All Regain FC</option><option>Avengers FC</option><option>Chunky Monkey FC</option><option>Eagle FC</option><option>First or Fence</option><option>Janissaries 1453</option><option>Lions FC</option><option>Masjid Samiya</option><option>Pakistan FC</option><option>Rose City FC</option><option>Scimitar</option><option>Shifty Shabab</option></select>
+    <section id="league">
+      <h2>League stage</h2>
+      <p class="note">Every team plays 3 games. The top 6 make the playoffs.</p>
+      <div class="slot"><h3>1:15 PM</h3><div class="games">
+        <div class="game" data-teams="Avengers FC|Shifty Shabab"><div class="field">Field 1</div><div class="team">Avengers FC</div><div class="vs">vs</div><div class="team">Shifty Shabab</div></div>
+        <div class="game" data-teams="All Regain FC|Rose City FC"><div class="field">Field 2</div><div class="team">All Regain FC</div><div class="vs">vs</div><div class="team">Rose City FC</div></div>
+        <div class="game" data-teams="Lions FC|Pakistan FC"><div class="field">Field 3</div><div class="team">Lions FC</div><div class="vs">vs</div><div class="team">Pakistan FC</div></div>
+      </div></div>
+      <div class="slot"><h3>1:45 PM</h3><div class="games">
+        <div class="game" data-teams="Scimitar|Masjid Samiya"><div class="field">Field 1</div><div class="team">Scimitar</div><div class="vs">vs</div><div class="team">Masjid Samiya</div></div>
+        <div class="game" data-teams="First or Fence|Janissaries 1453"><div class="field">Field 2</div><div class="team">First or Fence</div><div class="vs">vs</div><div class="team">Janissaries 1453</div></div>
+        <div class="game" data-teams="Chunky Monkey FC|Eagle FC"><div class="field">Field 3</div><div class="team">Chunky Monkey FC</div><div class="vs">vs</div><div class="team">Eagle FC</div></div>
+      </div></div>
+      <div class="slot"><h3>2:15 PM</h3><div class="games">
+        <div class="game" data-teams="Lions FC|Shifty Shabab"><div class="field">Field 1</div><div class="team">Lions FC</div><div class="vs">vs</div><div class="team">Shifty Shabab</div></div>
+        <div class="game" data-teams="Pakistan FC|Rose City FC"><div class="field">Field 2</div><div class="team">Pakistan FC</div><div class="vs">vs</div><div class="team">Rose City FC</div></div>
+        <div class="game" data-teams="All Regain FC|Avengers FC"><div class="field">Field 3</div><div class="team">All Regain FC</div><div class="vs">vs</div><div class="team">Avengers FC</div></div>
+      </div></div>
+      <div class="slot"><h3>2:45 PM</h3><div class="games">
+        <div class="game" data-teams="Scimitar|First or Fence"><div class="field">Field 1</div><div class="team">Scimitar</div><div class="vs">vs</div><div class="team">First or Fence</div></div>
+        <div class="game" data-teams="Janissaries 1453|Chunky Monkey FC"><div class="field">Field 2</div><div class="team">Janissaries 1453</div><div class="vs">vs</div><div class="team">Chunky Monkey FC</div></div>
+        <div class="game" data-teams="Masjid Samiya|Eagle FC"><div class="field">Field 3</div><div class="team">Masjid Samiya</div><div class="vs">vs</div><div class="team">Eagle FC</div></div>
+      </div></div>
+      <div class="slot"><h3>3:15 PM</h3><div class="games">
+        <div class="game" data-teams="Avengers FC|Pakistan FC"><div class="field">Field 1</div><div class="team">Avengers FC</div><div class="vs">vs</div><div class="team">Pakistan FC</div></div>
+        <div class="game" data-teams="Lions FC|All Regain FC"><div class="field">Field 2</div><div class="team">Lions FC</div><div class="vs">vs</div><div class="team">All Regain FC</div></div>
+        <div class="game" data-teams="Shifty Shabab|Rose City FC"><div class="field">Field 3</div><div class="team">Shifty Shabab</div><div class="vs">vs</div><div class="team">Rose City FC</div></div>
+      </div></div>
+      <div class="slot"><h3>3:45 PM</h3><div class="games">
+        <div class="game" data-teams="Janissaries 1453|Masjid Samiya"><div class="field">Field 1</div><div class="team">Janissaries 1453</div><div class="vs">vs</div><div class="team">Masjid Samiya</div></div>
+        <div class="game" data-teams="First or Fence|Eagle FC"><div class="field">Field 2</div><div class="team">First or Fence</div><div class="vs">vs</div><div class="team">Eagle FC</div></div>
+        <div class="game" data-teams="Scimitar|Chunky Monkey FC"><div class="field">Field 3</div><div class="team">Scimitar</div><div class="vs">vs</div><div class="team">Chunky Monkey FC</div></div>
+      </div></div>
+    </section>
+    <section>
+      <h2>Playoffs</h2>
+      <p class="note">Seeds 1 and 2 go straight to the semifinals.</p>
+      <div class="slot"><h3>4:15 PM</h3><p class="break">Break until 4:45 PM: playoff seeding and Maghrib</p></div>
+      <div class="slot"><h3>4:45 PM</h3><div class="games">
+        <div class="game"><div class="field">Field 1 · Quarterfinal 1</div><div class="team">Seed 3</div><div class="vs">vs</div><div class="team">Seed 6</div></div>
+        <div class="game"><div class="field">Field 2 · Quarterfinal 2</div><div class="team">Seed 4</div><div class="vs">vs</div><div class="team">Seed 5</div></div>
+      </div></div>
+      <div class="slot"><h3>5:30 PM</h3><div class="games">
+        <div class="game"><div class="field">Field 1 · Semifinal 1</div><div class="team">Seed 1</div><div class="vs">vs</div><div class="team">Lowest remaining seed</div></div>
+        <div class="game"><div class="field">Field 2 · Semifinal 2</div><div class="team">Seed 2</div><div class="vs">vs</div><div class="team">Other quarterfinal winner</div></div>
+      </div></div>
+      <div class="slot"><h3>6:15 PM</h3><div class="games">
+        <div class="game"><div class="field">Field 1 · Final</div><div class="team">Semifinal 1 winner</div><div class="vs">vs</div><div class="team">Semifinal 2 winner</div></div>
+      </div></div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('team').addEventListener('change', function () {
+      var team = this.value, league = document.getElementById('league');
+      league.classList.toggle('filtering', !!team);
+      league.querySelectorAll('.slot').forEach(function (slot) {
+        var any = false;
+        slot.querySelectorAll('.game').forEach(function (game) {
+          var hit = !!team && game.dataset.teams.split('|').indexOf(team) !== -1;
+          game.classList.toggle('match', hit); any = any || hit;
+        });
+        slot.classList.toggle('nomatch', !any);
+      });
+    });
+  </script>
+</body>
+</html>
